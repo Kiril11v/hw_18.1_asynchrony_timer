@@ -7,11 +7,11 @@ function countDown() {
 
     secondsEl.innerText = String(seconds).padStart(2, '0'); // if number < 2 symbols add 0
     minutesEl.innerText = String(minutes).padStart(2, '0');
+
     if (minutes === 0 && seconds === 0) {
         return;
         console.log('Time is up')
     }
-
 
     if (seconds === 0 && minutes > 0) {
         minutes--;
@@ -20,6 +20,7 @@ function countDown() {
     else {
         seconds--;
     }
+    
     setTimeout(countDown, 1000);
 }
 
