@@ -9,8 +9,7 @@ function countDown() {
     minutesEl.innerText = String(minutes).padStart(2, '0');
 
     if (minutes === 0 && seconds === 0) {
-        return;
-        console.log('Time is up')
+        return console.log('Time is up');
     }
 
     if (seconds === 0 && minutes > 0) {
@@ -20,7 +19,7 @@ function countDown() {
     else {
         seconds--;
     }
-    
+
     setTimeout(countDown, 1000);
 }
 
